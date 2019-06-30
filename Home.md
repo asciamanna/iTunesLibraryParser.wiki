@@ -15,7 +15,7 @@ Thanks for your interest in contributing. There are few rules to contributing to
 1. The majority of this library was written using TDD. It is expected that all new code comes with new microtests / unit tests and all changes come with tests around the changes. The current coverage is 100%, and while it's not the requirement, the expectation is for it to be very high. We want to be able to push new versions of the nuget package without any manual testing required. 
 1. The preference is to avoid code comments and instead focus on well-named methods and fields. Where methods and fields cannot convey intent we prefer an intention-revealing test case. If none of this are sufficient then a comment is appropriate. We rely on code comments when all other intention revealing approaches are insufficient. 
 #### Design Triggers
-We follow some of the code triggers described by Sandi Metz. They alone aren't necessarily standards but are typically true so we use them as design triggers to indicate we may need to refactor. Here is the list of our design triggers.
+We follow some design triggers as described by Sandi Metz. They alone aren't necessarily standards but are typically true so we use these as triggers to indicate that we may need to refactor. Here is the list of our design triggers.
 1. Classes should be very small, often not more than 50 LOC and beyond 100 LOC often means the object is doing too much.
 1. Methods should be very small, often not more than 5 LOC and beyond 10 LOC often means the method is doing too much.
 1. Classes should not have more than three dependencies. 
